@@ -1,15 +1,40 @@
-Project Name: Expose Lao Lai website.
+In China, the term “Lao Lai” refers to individuals who deliberately evade their debt repayment obligations and have lost their financial credibility. I once worked for a company whose owner was involved in what I experienced as deceptive business practices. Based on my personal experience, I decided to create a website to document and expose these practices, raise public awareness, and help others avoid similar situations.
 
-Project description: In China, “Lao Lai” refers to people who deliberately avoid paying debts and have lost their credit. I once encountered such a person and, for some reason, ended up working at his company. He turned out to be a scammer. So I created a website to expose him. The name of the website is “The Story of Lao Lai Wang Siyu.”
+The website is called “The Story of Lao Lai Wang Siyu.”
 
-Skills and deliverables: Next.js, Tailwind CSS, Linux, TypeScript.
+Technical Skills
 
-Website domain: There are two domains. https://llwsydgs.com is deployed on Vercel. https://llwsydgs.cn is deployed on Tencent Cloud, OpenCloudOS 9 system with Nginx server.
+Next.js, React, Tailwind CSS, TypeScript, Linux, Nginx, SEO, Responsive Web Design, and Cloud Deployment.
 
-Author Introduction: My name is Gao Bo. I am an experienced full-stack developer based in China. I designed and developed this website independently, and I decided to make the front-end part open-source.
+Website Deployment
 
-GitHub Repository: https://github.com/gaobo-code/Expose-Lao-Lai-website
+The website operates under two independent domains with different hosting environments:
 
-Front-end Details: The front-end is divided into ten main modules: homepage, articles, images, comics, videos, comments, scam companies, family scams, fortune house, and fun quiz. It uses responsive design and works well on both desktop and mobile devices. The website supports light and dark mode switching and is optimized for SEO, allowing search engines to index its content.
+https://llwsydgs.com — Deployed on Vercel.
 
-Back-end Details: The back-end includes QQ group management, comment management, system settings, and security features designed to help prevent hacking attempts and malicious attacks.
+https://llwsydgs.cn — Deployed on Tencent Cloud, running OpenCloudOS 9 with Nginx as the web server and reverse proxy.
+
+About the Developer
+
+My name is Gao Bo, and I am an experienced full-stack developer based in China. I independently designed, developed, deployed, and maintained the entire website, covering everything from front-end development and back-end functionality to server configuration and security.
+
+I also decided to make the front-end source code publicly available as an open-source project.
+
+GitHub Repository:
+https://github.com/gaobo-code/Expose-Lao-Lai-website
+
+Front-End Development
+
+The front-end consists of ten main functional modules: Homepage, Articles, Image Gallery, Comics, Videos, Comments, Company Scam Reports, Family-Related Scam Reports, Fortune-Telling House, Interactive Quiz.
+
+The website features a modern, responsive design that provides a consistent user experience across desktop and mobile devices. It supports both light and dark modes, with seamless theme switching.
+
+The website is also optimized for search engines (SEO), improving the visibility and discoverability of its public content.
+
+Back-End Development
+
+The back-end features a dedicated administration system that includes QQ group management, comment management, system configuration, and security management.
+
+Multiple security measures have been implemented to help protect the website against unauthorized access, malicious requests, hacking attempts, and other potential security threats.
+
+This project demonstrates my ability to independently deliver a complete, production-ready web application, from initial design and development to deployment, security, and ongoing maintenance.
