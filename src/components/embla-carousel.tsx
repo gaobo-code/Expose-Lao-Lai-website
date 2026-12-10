@@ -60,11 +60,30 @@ export default function EmblaCarousel({
     };
   }, [emblaApi])
 
+  useEffect(() => {
+    const handlePopState = (e: Event) => {
+      // 阻止默认后退行为，同时添加当前页面到历史栈抵消浏览器的后退操作
+      e.preventDefault();
+      setIsMobileOpen(false);
+    };
+
+    if (isMobileOpen) {
+      // 初始化时添加当前页面到历史栈，避免首次后退出现异常
+      window.history.pushState(null, '', window.location.href);
+      window.addEventListener('popstate', handlePopState);
+    } else {
+      window.removeEventListener('popstate', handlePopState);
+    }
+
+    return () => window.removeEventListener('popstate', handlePopState);
+  }, [isMobileOpen]);
+
   return (
     <Transition appear show={isMobileOpen} as={Fragment}>
       <Dialog
         onClose={() => {
           setIsMobileOpen(false);
+          window.history.back();
         }}
         className="relative z-50"
       >
@@ -82,6 +101,7 @@ export default function EmblaCarousel({
               className="w-full h-full box-border"
               onClick={() => {
                 setIsMobileOpen(false);
+                window.history.back();
               }}
             >
               <div className="embla" ref={emblaRef}>
