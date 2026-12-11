@@ -28,7 +28,7 @@ export default async function Article(props: Params) {
         datePublished={post.publishedAt}
         dateModified={post.modifiedAt}
         description={post.excerpt}
-        path={`https://llwsydgs.com/article/${params.slug}`}
+        path={`https://llwsydgs.cn/article/${params.slug}`}
       />
       <article>
         <PostHeader title={post.title} />
@@ -54,7 +54,7 @@ export async function generateMetadata(props: Params): Promise<Metadata> {
 
   const title = `${post.title}`;
   const excerpt = `${post.excerpt}`;
-  const image = post.image ?? "https://llwsydgs.com/opengraph-image.png";
+  const image = post.image ?? "https://llwsydgs.cn/opengraph-image.png";
   const author = "高勃";
   const keywords = `${post.keywords}`;
 
@@ -64,12 +64,12 @@ export async function generateMetadata(props: Params): Promise<Metadata> {
     keywords: keywords,
     authors: [{ name: author }],
     alternates: {
-      canonical: `https://llwsydgs.cn/article/${params.slug}`
+      canonical: `https://llwsydgs.com/article/${params.slug}`
     },
     openGraph: {
       title: title,
       description: excerpt,
-      url: `https://llwsydgs.com/article/${params.slug}`,
+      url: `https://llwsydgs.cn/article/${params.slug}`,
       siteName: "老赖王思宇的故事",
       locale: "zh-CN",
       type: "article",

@@ -15,12 +15,12 @@ export const metadata: Metadata = {
     "骗子公司",
   ],
   alternates: {
-    canonical: "https://llwsydgs.cn/article/ouji"
+    canonical: "https://llwsydgs.com/article/ouji"
   },
   openGraph: {
     title: "骗子偶寄和其小号",
     description: "曝光了王思宇及其团队，在QQ群表演杀猪盘骗人的过程。",
-    url: "https://llwsydgs.com/article/ouji",
+    url: "https://llwsydgs.cn/article/ouji",
     siteName: "老赖王思宇的故事",
     locale: "zh-CN",
     publishedTime: "2026-01-17",
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     type: "article",
     images: [
       {
-        url: "https://llwsydgs.com/opengraph-image.png",
+        url: "https://llwsydgs.cn/opengraph-image.png",
         width: 1200,
         height: 630,
         alt: "老赖王思宇年轻时的照片",
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "骗子偶寄和其小号",
     description: "曝光了王思宇及其团队，在QQ群表演杀猪盘骗人的过程。",
-    images: ["https://llwsydgs.com/opengraph-image.png"],
+    images: ["https://llwsydgs.cn/opengraph-image.png"],
   }
 };
 
@@ -56,7 +56,7 @@ export default function OujiLayout({
       authorName="高勃"
       datePublished="2026-01-17"
       dateModified="2026-07-08"
-      path="https://llwsydgs.com/article/ouji"
+      path="https://llwsydgs.cn/article/ouji"
     />
     <ArticleLayoutShell>{children}</ArticleLayoutShell>
   </>;

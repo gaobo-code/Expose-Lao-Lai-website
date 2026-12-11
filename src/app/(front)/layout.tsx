@@ -41,18 +41,18 @@ export const metadata: Metadata = {
   description: "王思宇是一个沈阳软件行业中的老板，骗取项目定金，严重拖欠工资，还雇佣打手欺负程序员，还策划过将单位的漂亮女员工骗到西双版纳旅游，被众多员工和客户起诉到法院，成为了老赖，然后又通过他人的名义继续在沈阳开办公司。",
   keywords: ["老赖", "王思宇", "沈阳", "软件开发", "沈阳衡源网络科技", "辽宁志在远方网络科技", "大连火石致远科技", "拖欠工资", "骗取项目定金"],
   alternates: {
-    canonical: "https://llwsydgs.cn"
+    canonical: "https://llwsydgs.com"
   },
   openGraph: {
     title: "老赖王思宇的故事",
     description: "王思宇是一个沈阳软件行业中的老板，骗取项目定金，严重拖欠工资，还雇佣打手欺负程序员，还策划过将单位的漂亮女员工骗到西双版纳旅游，被众多员工和客户起诉到法院，成为了老赖，然后又通过他人的名义继续在沈阳开办公司。",
-    url: "https://llwsydgs.com",
+    url: "https://llwsydgs.cn",
     siteName: "老赖王思宇的故事",
     locale: "zh-CN",
     type: "website",
     images: [
       {
-        url: "https://llwsydgs.com/opengraph-image.png",
+        url: "https://llwsydgs.cn/opengraph-image.png",
         width: 1200,
         height: 630,
         alt: "老赖王思宇年轻时的照片"
@@ -63,7 +63,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "老赖王思宇的故事",
     description: "王思宇是一个沈阳软件行业中的老板，骗取项目定金，严重拖欠工资，还雇佣打手欺负程序员，还策划过将单位的漂亮女员工骗到西双版纳旅游，被众多员工和客户起诉到法院，成为了老赖，然后又通过他人的名义继续在沈阳开办公司。",
-    images: ["https://llwsydgs.com/opengraph-image.png"],
+    images: ["https://llwsydgs.cn/opengraph-image.png"],
   }
 };
 

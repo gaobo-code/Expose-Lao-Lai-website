@@ -6,10 +6,10 @@ import { comments } from "@/lib/data";
 export const metadata: Metadata = {
   title: "老赖王思宇的故事",
   alternates: {
-    canonical: "https://llwsydgs.cn/comment"
+    canonical: "https://llwsydgs.com/comment"
   },
   openGraph: {
-    url: "https://llwsydgs.com/comment",
+    url: "https://llwsydgs.cn/comment",
   },
   robots: {
     index: false,

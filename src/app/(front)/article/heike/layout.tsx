@@ -15,12 +15,12 @@ export const metadata: Metadata = {
     "电信诈骗"
   ],
   alternates: {
-    canonical: "https://llwsydgs.cn/article/heike"
+    canonical: "https://llwsydgs.com/article/heike"
   },
   openGraph: {
     title: "王思宇派黑客奇袭我网站服务器全程",
     description: "在2025年12月初，王思宇竟然派黑客奇袭了《老赖王思宇的故事》网站，这是出乎意料的，可见王思宇的重视程度。",
-    url: "https://llwsydgs.com/article/heike",
+    url: "https://llwsydgs.cn/article/heike",
     siteName: "老赖王思宇的故事",
     locale: "zh-CN",
     publishedTime: "2026-01-17",
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     type: "article",
     images: [
       {
-        url: "https://llwsydgs.com/opengraph-image.png",
+        url: "https://llwsydgs.cn/opengraph-image.png",
         width: 1200,
         height: 630,
         alt: "老赖王思宇年轻时的照片",
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "王思宇派黑客奇袭我网站服务器全程",
     description: "在2025年12月初，王思宇竟然派黑客奇袭了《老赖王思宇的故事》网站，这是出乎意料的，可见王思宇的重视程度。",
-    images: ["https://llwsydgs.com/opengraph-image.png"],
+    images: ["https://llwsydgs.cn/opengraph-image.png"],
   }
 };
 
@@ -56,7 +56,7 @@ export default function HeikeLayout({
       authorName="高勃"
       datePublished="2026-01-17"
       dateModified="2026-07-08"
-      path="https://llwsydgs.com/article/heike"
+      path="https://llwsydgs.cn/article/heike"
     />
     <ArticleLayoutShell>{children}</ArticleLayoutShell>
   </>;

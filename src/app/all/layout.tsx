@@ -23,18 +23,18 @@ const zcool = localFont({
 export const metadata: Metadata = {
   title: "老赖王思宇的故事",
   alternates: {
-    canonical: "https://llwsydgs.cn/all"
+    canonical: "https://llwsydgs.com/all"
   },
   openGraph: {
     title: "老赖王思宇的休闲馆",
     description: "包括骗子公司专题、亲属骗人专题、占卜屋、趣味问答四个板块。",
-    url: "https://llwsydgs.com/all",
+    url: "https://llwsydgs.cn/all",
     siteName: "老赖王思宇的故事",
     locale: "zh-CN",
     type: "website",
     images: [
       {
-        url: "https://llwsydgs.com/opengraph-image.png",
+        url: "https://llwsydgs.cn/opengraph-image.png",
         width: 1200,
         height: 630,
         alt: "老赖王思宇年轻时的照片"
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "老赖王思宇的休闲馆",
     description: "包括骗子公司专题、亲属骗人专题、占卜屋、趣味问答四个板块。",
-    images: ["https://llwsydgs.com/opengraph-image.png"],
+    images: ["https://llwsydgs.cn/opengraph-image.png"],
   },
   robots: { index: false, follow: false }
 };

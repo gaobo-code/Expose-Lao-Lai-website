@@ -14,7 +14,7 @@ export default function ArticleJsonLd({
   title,
   description,
   path,
-  image = "https://llwsydgs.com/opengraph-image.png",
+  image = "https://llwsydgs.cn/opengraph-image.png",
   datePublished,
   dateModified,
   authorName = "高勃",
@@ -38,7 +38,7 @@ export default function ArticleJsonLd({
       name: "老赖王思宇的故事",
       logo: {
         "@type": "ImageObject",
-        url: "https://llwsydgs.com/web-app-manifest-512x512.png",
+        url: "https://llwsydgs.cn/web-app-manifest-512x512.png",
       },
     },
     mainEntityOfPage: {
