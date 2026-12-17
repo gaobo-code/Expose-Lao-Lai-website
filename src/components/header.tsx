@@ -141,9 +141,9 @@ const Header = () => {
           className="block b:hidden"
         />
         <div>
-          <h1 className="text-[1.4rem] b:text-[1.7rem] leading-none font-medium text-white mb-[2px] mt-[2px]">
+          <h2 className="text-[1.4rem] b:text-[1.7rem] leading-none font-medium text-white mb-[2px] mt-[2px]">
             曝光老赖
-          </h1>
+          </h2>
           <div className="text-xs leading-none font-medium text-white tracking-widest text-center">
             Expose Lao Lai
           </div>

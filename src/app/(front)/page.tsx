@@ -31,9 +31,9 @@ export default function Home() {
     <>
       <section className="w-full xl:w-320 flex flex-col items-center pt-15 pb-22 px-4 sm:px-8 box-border">
         <div className="relative mb-13 normal-font">
-          <h1 className="text-6xl sm:text-7xl b:text-8xl font-extrabold opacity-40 dark:opacity-8 text-outline uppercase leading-[1.3] tracking-widest">
+          <h2 className="text-6xl sm:text-7xl b:text-8xl font-extrabold opacity-40 dark:opacity-8 text-outline uppercase leading-[1.3] tracking-widest">
             LaoLai
-          </h1>
+          </h2>
 
           <div className="flex flex-col items-center absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2">
             <h1 className="text-[27px] sm:text-[29px] b:text-[35px] b:text-4xl font-semibold leading-[1.6] text-hometitle tracking-wider">
@@ -135,14 +135,14 @@ export default function Home() {
       <div className="w-screen flex justify-center bg-secondbackground">
         <section className="w-full xl:w-320 flex flex-col items-center pt-15 pb-23 px-4 sm:px-8 box-border">
           <div className="relative mb-13 normal-font">
-            <h1 className="text-6xl sm:text-7xl b:text-8xl font-extrabold opacity-40 dark:opacity-8 text-outline uppercase leading-[1.3] tracking-normal">
+            <h2 className="text-6xl sm:text-7xl b:text-8xl font-extrabold opacity-40 dark:opacity-8 text-outline uppercase leading-[1.3] tracking-normal">
               Evidence
-            </h1>
+            </h2>
 
             <div className="flex flex-col items-center absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2">
-              <h1 className="text-[27px] sm:text-[29px] b:text-[35px] b:text-4xl font-semibold leading-[1.6] text-hometitle">
+              <h2 className="text-[27px] sm:text-[29px] b:text-[35px] b:text-4xl font-semibold leading-[1.6] text-hometitle">
                 证&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;据
-              </h1>
+              </h2>
               <div className="h-[3px] w-[60px] bg-maincolor"></div>
             </div>
           </div>
