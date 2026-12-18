@@ -47,7 +47,7 @@ export default function Video() {
                 <div className="relative aspect-video w-full overflow-hidden bg-[#20252c]">
                   <Image
                     src={video.poster}
-                    alt=""
+                    alt={`图片:${video.title}`}
                     fill
                     sizes="(min-width: 960px) 40vw, 100vw"
                     priority
