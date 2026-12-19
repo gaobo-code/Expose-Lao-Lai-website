@@ -23,11 +23,11 @@ export default async function Article(props: Params) {
   return (
     <>
       <ArticleJsonLd
-        title={post.title}
+        title={post.longTitle}
         image={post.image}
         datePublished={post.publishedAt}
         dateModified={post.modifiedAt}
-        description={post.excerpt}
+        description={post.desc}
         path={`https://llwsydgs.cn/article/${params.slug}`}
       />
       <article>
@@ -57,10 +57,12 @@ export async function generateMetadata(props: Params): Promise<Metadata> {
   const image = post.image ?? "https://llwsydgs.cn/opengraph-image.png";
   const author = "高勃";
   const keywords = `${post.keywords}`;
+  const longTitle = `${post.longTitle}`;
+  const desc = `${post.desc}`;
 
   return {
-    title: title,
-    description: excerpt,
+    title: longTitle,
+    description: desc,
     keywords: keywords,
     authors: [{ name: author }],
     alternates: {

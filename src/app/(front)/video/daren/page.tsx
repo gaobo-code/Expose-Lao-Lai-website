@@ -3,8 +3,8 @@ import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "程序员索要工资，反被王思宇殴打！",
-  description: "辽宁志在远方网络科技的一名员工，比较勇敢，去向王思宇索要工资，反被王思宇殴打，嚣张至极！",
+  title: "程序员讨薪遭殴打 - 王思宇暴力对待程序员事件曝光",
+  description: "辽宁志在远方网络科技一名员工因被拖欠工资，勇敢向王思宇讨薪，不料竟遭到王思宇殴打，如此嚣张跋扈，令人愤慨！",
   keywords: ["沈阳衡源网络科技", "辽宁志在远方网络科技", "大连火石致远科技", "王思宇", "甄世昊"],
   alternates: {
     canonical: "https://llwsydgs.com/video/daren"

@@ -8,4 +8,6 @@ export type Post = {
   publishedAt?: string;
   modifiedAt?: string;
   image?: string;
+  longTitle: string;
+  desc: string;
 };

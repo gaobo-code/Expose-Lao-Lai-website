@@ -3,8 +3,8 @@ import ArticleLayoutShell from "../article-layout-shell";
 import ArticleJsonLd from "@/components/article-json-ld";
 
 export const metadata: Metadata = {
-  title: "王思宇派黑客奇袭我网站服务器全程",
-  description: "在2025年12月初，王思宇竟然派黑客奇袭了《老赖王思宇的故事》网站，这是出乎意料的，可见王思宇的重视程度。",
+  title: "王思宇派黑客奇袭我网站服务器全程 - CPU飙升、系统后门与文件篡改",
+  description: "2025年12月初，《老赖王思宇的故事》网站遭遇王思宇雇佣的黑客攻击，服务器受到异常冲击，令人始料未及。这一事件也从侧面反映出王思宇对该网站的关注程度。",
   authors: [{ name: "高勃" }],
   keywords: [
     "黑客",
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     siteName: "老赖王思宇的故事",
     locale: "zh-CN",
     publishedTime: "2026-01-17",
-    modifiedTime: "2026-07-08",
+    modifiedTime: "2026-12-19",
     authors: ["高勃"],
     type: "article",
     images: [
@@ -55,7 +55,7 @@ export default function HeikeLayout({
       description={metadata.description as string}
       authorName="高勃"
       datePublished="2026-01-17"
-      dateModified="2026-07-08"
+      dateModified="2026-12-19"
       path="https://llwsydgs.cn/article/heike"
     />
     <ArticleLayoutShell>{children}</ArticleLayoutShell>

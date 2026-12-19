@@ -3,8 +3,8 @@ import ArticleLayoutShell from "../article-layout-shell";
 import ArticleJsonLd from "@/components/article-json-ld";
 
 export const metadata: Metadata = {
-  title: "骗子偶寄和其小号",
-  description: "曝光了王思宇及其团队，在QQ群表演杀猪盘骗人的过程。",
+  title: "骗子偶寄和其小号 - 揭秘王思宇团队在QQ群中的行骗套路与过程",
+  description: "揭露王思宇及其团队在QQ群中上演“杀猪盘”骗局的全过程，展示他们如何通过虚假身份、刻意伪装和话术诱导群成员，一步步实施欺骗。",
   authors: [{ name: "高勃" }],
   keywords: [
     "老赖",
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     siteName: "老赖王思宇的故事",
     locale: "zh-CN",
     publishedTime: "2026-01-17",
-    modifiedTime: "2026-07-08",
+    modifiedTime: "2026-12-19",
     authors: ["高勃"],
     type: "article",
     images: [
@@ -55,7 +55,7 @@ export default function OujiLayout({
       description={metadata.description as string}
       authorName="高勃"
       datePublished="2026-01-17"
-      dateModified="2026-07-08"
+      dateModified="2026-12-19"
       path="https://llwsydgs.cn/article/ouji"
     />
     <ArticleLayoutShell>{children}</ArticleLayoutShell>

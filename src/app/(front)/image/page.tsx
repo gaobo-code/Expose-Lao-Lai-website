@@ -4,8 +4,8 @@ import DesktopPage from "./desktopPage";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "老赖王思宇的图片",
-  description: "王思宇是一个沈阳软件行业中的老板，甄世昊是他的助手，他们的公司包括辽宁志在远方网络科技，大连火石致远科技，沈阳衡源网络科技。",
+  title: "老赖王思宇的图片 - 王思宇、甄世昊及关联公司的真实照片",
+  description: "王思宇是沈阳软件行业的一名老板，甄世昊是其助手，他们的公司包括辽宁志在远方网络科技，大连火石致远科技，沈阳衡源网络科技。",
   keywords: ["沈阳衡源网络科技", "辽宁志在远方网络科技", "大连火石致远科技", "甄世昊"],
   alternates: {
     canonical: "https://llwsydgs.com/image"
