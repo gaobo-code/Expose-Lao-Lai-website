@@ -4,7 +4,7 @@ import type { Metadata } from "next";
 import { comments } from "@/lib/data";
 
 export const metadata: Metadata = {
-  title: "老赖王思宇的评论 - 网友留言、精彩点评与事件交流",
+  title: "老赖王思宇的评论 · 网友留言、精彩点评与事件交流",
   alternates: {
     canonical: "https://llwsydgs.com/comment"
   },

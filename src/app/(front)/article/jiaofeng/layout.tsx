@@ -3,7 +3,7 @@ import ArticleLayoutShell from "../article-layout-shell";
 import ArticleJsonLd from "@/components/article-json-ld";
 
 export const metadata: Metadata = {
-  title: "与黑客的第二次交锋 - 王思宇设下圈套，网站再次遭遇黑客攻击",
+  title: "与黑客的第二次交锋 · 王思宇设下圈套，网站再次遭遇黑客攻击",
   description: "首次与黑客交锋并取得胜利后，网站平稳运行了一个多月。王思宇团队仍不甘心，再次设下圈套，迫使我迎来第二次对决。这一次，黑客也亮出了所谓的杀手锏。",
   authors: [{ name: "高勃" }],
   keywords: [

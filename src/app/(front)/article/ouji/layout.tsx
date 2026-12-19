@@ -3,7 +3,7 @@ import ArticleLayoutShell from "../article-layout-shell";
 import ArticleJsonLd from "@/components/article-json-ld";
 
 export const metadata: Metadata = {
-  title: "骗子偶寄和其小号 - 揭秘王思宇团队在QQ群中的行骗套路与过程",
+  title: "骗子偶寄和其小号 · 揭秘王思宇团队在QQ群中的行骗套路与过程",
   description: "揭露王思宇及其团队在QQ群中上演“杀猪盘”骗局的全过程，展示他们如何通过虚假身份、刻意伪装和话术诱导群成员，一步步实施欺骗。",
   authors: [{ name: "高勃" }],
   keywords: [

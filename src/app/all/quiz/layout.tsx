@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "趣味问答 - 挑战狼王，开启趣味知识之旅",
+  title: "趣味问答 · 挑战狼王，开启趣味知识之旅",
   description: "挑战趣味问答，答对问题即可揍大灰狼！",
   alternates: { canonical: "https://llwsydgs.com/all/quiz" },
   openGraph: {

@@ -3,7 +3,7 @@ import ArticleLayoutShell from "../article-layout-shell";
 import ArticleJsonLd from "@/components/article-json-ld";
 
 export const metadata: Metadata = {
-  title: "QQ群的骇人言论 - 刘圣慈自称被王思宇派往缅北培训，学会新招水牢",
+  title: "QQ群的骇人言论 · 刘圣慈自称被王思宇派往缅北培训，学会新招水牢",
   description: "有人在QQ群中声称，曾被派往缅北参加培训，并学会了一招名为“水牢”的手段：将人困在水中，再通过电击进行折磨，甚至声称能够实现全方位电击。",
   authors: [{ name: "高勃" }],
   keywords: [

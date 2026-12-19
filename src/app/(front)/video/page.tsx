@@ -4,7 +4,7 @@ import type { Metadata } from "next";
 import { ArrowRight, Play } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "老赖王思宇的视频 - 员工控诉与客户真实讲述",
+  title: "老赖王思宇的视频 · 员工控诉与客户真实讲述",
   description: "王思宇是沈阳软件行业的一名老板，涉嫌骗取项目定金、恶意拖欠员工工资，涉及辽宁志在远方网络科技、大连火石致远科技及沈阳衡源网络科技等多家公司。",
   keywords: ["沈阳衡源网络科技", "辽宁志在远方网络科技", "大连火石致远科技", "王思宇", "甄世昊"],
   alternates: {

@@ -3,7 +3,7 @@ import ArticleLayoutShell from "../article-layout-shell";
 import ArticleJsonLd from "@/components/article-json-ld";
 
 export const metadata: Metadata = {
-  title: "王思宇派黑客奇袭我网站服务器全程 - CPU飙升、系统后门与文件篡改",
+  title: "王思宇派黑客奇袭我网站服务器全程 · CPU飙升、系统后门与文件篡改",
   description: "2025年12月初，《老赖王思宇的故事》网站遭遇王思宇雇佣的黑客攻击，服务器受到异常冲击，令人始料未及。这一事件也从侧面反映出王思宇对该网站的关注程度。",
   authors: [{ name: "高勃" }],
   keywords: [

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "骗子公司专题 - 真实案例揭露求职陷阱与企业欺诈套路",
+  title: "骗子公司专题 · 真实案例揭露求职陷阱与企业欺诈套路",
   description: "骗子公司与求职骗局案例目录，记录真实经历，警惕招聘与商业合作陷阱。",
   alternates: { canonical: "https://llwsydgs.com/all/company" },
   openGraph: {

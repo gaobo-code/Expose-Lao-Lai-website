@@ -3,7 +3,7 @@ import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "与王思宇合作过的客户发声：曝光王思宇欺诈客户、拖欠软件项目尾款的经历",
+  title: "与王思宇合作过的客户发声 · 曝光王思宇欺诈客户、拖欠软件项目尾款的经历",
   description: "与王思宇合作过的客户现身说法，两个软件项目完成后，遭遇尾款拖欠，客户忍无可忍，公开揭露合作经历，对王思宇的评价，真是小刀拉屁股，开眼了！",
   keywords: ["沈阳衡源网络科技", "辽宁志在远方网络科技", "大连火石致远科技", "王思宇", "甄世昊"],
   alternates: {
