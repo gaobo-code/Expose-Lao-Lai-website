@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     "电信诈骗"
   ],
   alternates: {
-    canonical: "https://llwsydgs.cn/article/hairen"
+    canonical: "https://www.llwsydgs.cn/article/hairen"
   },
   openGraph: {
     title: "QQ群的骇人言论",
     description: "有人在QQ群中说，曾经去缅北参加了培训，新学了一招，叫水牢，就是把人困在水里，然后放电，全方位的电。",
-    url: "https://llwsydgs.cn/article/hairen",
+    url: "https://www.llwsydgs.cn/article/hairen",
     siteName: "老赖王思宇的故事",
     locale: "zh-CN",
     publishedTime: "2026-02-04",
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     type: "article",
     images: [
       {
-        url: "https://llwsydgs.cn/opengraph-image.png",
+        url: "https://www.llwsydgs.cn/opengraph-image.png",
         width: 1200,
         height: 630,
         alt: "老赖王思宇年轻时的照片",
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "QQ群的骇人言论",
     description: "有人在QQ群中说，曾经去缅北参加了培训，新学了一招，叫水牢，就是把人困在水里，然后放电，全方位的电。",
-    images: ["https://llwsydgs.cn/opengraph-image.png"],
+    images: ["https://www.llwsydgs.cn/opengraph-image.png"],
   }
 };
 
@@ -57,7 +57,7 @@ export default function HairenLayout({
       authorName="高勃"
       datePublished="2026-02-04"
       dateModified="2026-12-19"
-      path="https://llwsydgs.cn/article/hairen"
+      path="https://www.llwsydgs.cn/article/hairen"
     />
     <ArticleLayoutShell>{children}</ArticleLayoutShell>
   </>;

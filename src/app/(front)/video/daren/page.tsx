@@ -7,10 +7,10 @@ export const metadata: Metadata = {
   description: "辽宁志在远方网络科技一名员工因被拖欠工资，勇敢向王思宇讨薪，不料竟遭到王思宇殴打，如此嚣张跋扈，令人愤慨！",
   keywords: ["沈阳衡源网络科技", "辽宁志在远方网络科技", "大连火石致远科技", "王思宇", "甄世昊"],
   alternates: {
-    canonical: "https://llwsydgs.cn/video/daren"
+    canonical: "https://www.llwsydgs.cn/video/daren"
   },
   openGraph: {
-    url: "https://llwsydgs.cn/video/daren",
+    url: "https://www.llwsydgs.cn/video/daren",
   }
 };
 

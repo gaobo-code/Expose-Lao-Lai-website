@@ -3,7 +3,7 @@ User-agent: *
 Allow: /
 
 # Host
-Host: https://llwsydgs.cn
+Host: https://www.llwsydgs.cn
 
 # Sitemaps
-Sitemap: https://llwsydgs.cn/sitemap.xml
+Sitemap: https://www.llwsydgs.cn/sitemap.xml

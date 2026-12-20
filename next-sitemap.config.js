@@ -1,6 +1,6 @@
 // next-sitemap.js
 module.exports = {
-  siteUrl: 'https://llwsydgs.cn',
+  siteUrl: 'https://www.llwsydgs.cn',
   generateRobotsTxt: true,  // Generates robots.txt file (optional)
   sitemapSize: 500,  // Max number of URLs per sitemap file
   exclude: [
