@@ -23,7 +23,7 @@ const zcool = localFont({
 export const metadata: Metadata = {
   title: "老赖王思宇的休闲馆 · 骗子公司、亲属骗人、占卜屋、趣味问答",
   alternates: {
-    canonical: "https://llwsydgs.com/all"
+    canonical: "https://llwsydgs.cn/all"
   },
   openGraph: {
     title: "老赖王思宇的休闲馆",
