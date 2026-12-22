@@ -66,7 +66,7 @@ export async function generateMetadata(props: Params): Promise<Metadata> {
     keywords: keywords,
     authors: [{ name: author }],
     alternates: {
-      canonical: `https://www.llwsydgs.cn/article/${params.slug}`
+      canonical: `https://www.llwsydgs.com/article/${params.slug}`
     },
     openGraph: {
       title: title,

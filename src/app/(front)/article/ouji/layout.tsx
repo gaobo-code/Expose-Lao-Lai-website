@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     "骗子公司",
   ],
   alternates: {
-    canonical: "https://www.llwsydgs.cn/article/ouji"
+    canonical: "https://www.llwsydgs.com/article/ouji"
   },
   openGraph: {
     title: "骗子偶寄和其小号",

@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     "电信诈骗"
   ],
   alternates: {
-    canonical: "https://www.llwsydgs.cn/article/hairen"
+    canonical: "https://www.llwsydgs.com/article/hairen"
   },
   openGraph: {
     title: "QQ群的骇人言论",

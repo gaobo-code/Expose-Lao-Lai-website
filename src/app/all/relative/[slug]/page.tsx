@@ -53,7 +53,7 @@ export async function generateMetadata({ params: paramsPromise }: Params): Promi
 
   return {
     title: post.title,
-    alternates: { canonical: `https://www.llwsydgs.cn/all/relative/${slug}` },
+    alternates: { canonical: `https://www.llwsydgs.com/all/relative/${slug}` },
     openGraph: { title: post.title, url: `https://www.llwsydgs.cn/all/relative/${slug}` },
     twitter: { title: post.title },
     robots: {

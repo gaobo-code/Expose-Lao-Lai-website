@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     "电信诈骗"
   ],
   alternates: {
-    canonical: "https://www.llwsydgs.cn/article/jiaofeng"
+    canonical: "https://www.llwsydgs.com/article/jiaofeng"
   },
   openGraph: {
     title: "与黑客的第二次交锋",
