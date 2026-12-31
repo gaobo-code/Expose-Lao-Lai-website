@@ -10,35 +10,51 @@ export function cn(...inputs: ClassValue[]) {
   return twMerge(clsx(inputs))
 }
 
-// Copy link function
-export const copyLinkFun = () => {
-  const url = window.location.href; // Get the current URL
+export const copyLinkFun = async () => {
+  const url = window.location.href;
 
-  // Try using Clipboard API first (modern browsers)
-  if (navigator.clipboard && navigator.clipboard.writeText) {
-    navigator.clipboard.writeText(url).then(() => {
-      toast.success('复制链接成功');
-    }).catch((err) => {
-      toast.error('复制链接失败');
-    });
-  }
-  // Fallback to document.execCommand (for older browsers and mobile)
-  else {
-    const textArea = document.createElement('textarea');
-    textArea.value = url; // Set the value to the current URL
-    document.body.appendChild(textArea);
-    textArea.select(); // Select the text
+  if (typeof navigator.clipboard?.writeText === 'function') {
     try {
-      const successful = document.execCommand('copy');
-      if (successful) {
-        toast.success('复制链接成功');
-      } else {
-        toast.error('复制链接失败');
-      }
-    } catch (err) {
-      toast.error('复制链接失败');
+      await navigator.clipboard.writeText(url);
+      toast.success('复制链接成功');
+      return;
+    } catch (error) {
+      console.warn('Clipboard API could not copy the link.', error);
     }
-    document.body.removeChild(textArea); // Clean up
+  }
+
+  const previousFocus = document.activeElement;
+  const textArea = document.createElement('textarea');
+  textArea.value = url;
+  textArea.readOnly = true;
+  textArea.style.position = 'fixed';
+  textArea.style.top = '0';
+  textArea.style.left = '0';
+  textArea.style.opacity = '0';
+
+  let copied = false;
+  try {
+    document.body.appendChild(textArea);
+    textArea.focus({ preventScroll: true });
+    textArea.select();
+    textArea.setSelectionRange(0, url.length);
+    copied = document.execCommand('copy');
+    if (!copied) {
+      console.warn('The browser declined the fallback copy command.');
+    }
+  } catch (error) {
+    console.warn('The fallback copy command failed.', error);
+  } finally {
+    textArea.remove();
+    if (previousFocus instanceof HTMLElement) {
+      previousFocus.focus({ preventScroll: true });
+    }
+  }
+
+  if (copied) {
+    toast.success('复制链接成功');
+  } else {
+    toast.error('复制链接失败');
   }
 }
 
