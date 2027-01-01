@@ -125,18 +125,6 @@
     max-width: 460px
 }
 
-.constellation {
-    position: absolute;
-    z-index: 1;
-    left: 50%;
-    top: 12%;
-    width: min(620px, 82vw);
-    height: 1px;
-    transform: translateX(-50%);
-    background: linear-gradient(90deg, transparent, rgba(110, 204, 204, .25), rgba(221, 193, 112, .3), rgba(110, 204, 204, .25), transparent);
-    box-shadow: 0 0 25px rgba(85, 194, 196, .22)
-}
-
 @keyframes cardGlow {
     to {
         transform: rotate(360deg)
@@ -174,10 +162,6 @@
 
     .reading {
         padding-block: 0
-    }
-
-    .constellation {
-        top: 10%
     }
 }
 

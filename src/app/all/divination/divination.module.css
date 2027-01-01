@@ -23,7 +23,7 @@
 
 /* 软键盘会缩短动态视口；键盘收起后该媒体查询自动失效。 */
     .keyboardOpen .header,
-    .keyboardOpen .back,
+    .keyboardOpen:not(.keyboardFallback) .back,
     .keyboardOpen .shell footer {
         display: none;
     }
@@ -70,11 +70,19 @@
         height: 40px;
     }
 
+.keyboardFallback {
+    --fallback-back-space: 56px;
+}
+
+.keyboardFallback .shell {
+    padding-top: calc(var(--compact-shell-padding) + var(--fallback-back-space));
+}
+
 .keyboardFallback .content {
     display: flex;
     flex-direction: column;
     /* Leave the bottom half and 16px clear when the keyboard size is unknown. */
-    height: max(0px, calc(50dvh - var(--site-header-height) - var(--compact-shell-padding) - 16px));
+    height: max(64px, calc(50dvh - var(--site-header-height) - var(--compact-shell-padding) - var(--fallback-back-space) - 16px));
     overflow-y: auto;
 }
 
@@ -646,7 +654,8 @@
 }
 @media(max-width:640px) {
     .game {
-        min-height: 0
+        min-height: 0;
+        overflow: clip
     }
 
     .backdrop {
@@ -668,7 +677,8 @@
     }
 
     .shell {
-        padding: 15px 14px 10px
+        padding: 15px 14px 10px;
+        grid-template-columns: minmax(0, 1fr)
     }
 
     .header h1 {
@@ -681,7 +691,8 @@
     }
 
     .content {
-        padding: 8px 0
+        padding: 8px 0;
+        grid-template-columns: minmax(0, 1fr)
     }
 
     .ask {
@@ -736,7 +747,8 @@
     }
 
     .result {
-        grid-template-columns: 1fr;
+        max-width: 100%;
+        grid-template-columns: minmax(0, 1fr);
         gap: 16px;
         text-align: center
     }
@@ -766,9 +778,8 @@
         padding: 8px 12px;
         border-radius: 8px;
         color: #e2e6e2;
-        background: rgba(3, 12, 17, .72);
-        text-shadow: 0 1px 2px #000;
-        backdrop-filter: blur(4px)
+        background: radial-gradient(ellipse closest-side, rgba(108, 161, 156, .18), transparent);
+        text-shadow: 0 1px 2px #000
     }
 
     .advice {

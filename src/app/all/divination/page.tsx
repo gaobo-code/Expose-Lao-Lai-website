@@ -27,8 +27,9 @@ const FORTUNES: Fortune[] = [
 ];
 
 const CARD_INDEXES = [0, 1, 2] as const;
+const getQuestionCharacters = (value: string) => Array.from(value.replace(/\s+/g, ""));
 const normalizeQuestion = (value: string) =>
-  Array.from(value.replace(/\s+/g, "")).slice(0, 50).join("");
+  getQuestionCharacters(value).slice(0, 50).join("");
 
 const FORTUNE_LEVEL_CLASS: Record<Fortune["level"], string> = {
   "大吉": styles.fortuneGreat,
@@ -40,6 +41,7 @@ const FORTUNE_LEVEL_CLASS: Record<Fortune["level"], string> = {
 
 export default function DivinationPage() {
   const [question, setQuestion] = useState("");
+  const [isComposingQuestion, setIsComposingQuestion] = useState(false);
   const [step, setStep] = useState<GameStep>("question");
   const [fortune, setFortune] = useState<Fortune | null>(null);
   const [chosenCard, setChosenCard] = useState<number | null>(null);
@@ -49,6 +51,7 @@ export default function DivinationPage() {
   const [legacyKeyboardFallback, setLegacyKeyboardFallback] = useState(false);
   const askRef = useRef<HTMLDivElement>(null);
   const timers = useRef<number[]>([]);
+  const questionLength = getQuestionCharacters(question).length;
 
   useLayoutEffect(() => {
     if (!askRef.current || initialAskTop !== null) return;
@@ -185,7 +188,6 @@ export default function DivinationPage() {
       <div className={effects.aurora} aria-hidden="true" />
       <div className={magic.dust} aria-hidden="true" />
       <div className={magic.frame} aria-hidden="true" />
-      <div className={polish.constellation} aria-hidden="true" />
       <div className={background.nebula} aria-hidden="true" />
       <div className={background.celestial} aria-hidden="true">
         <i /><i /><i /><i /><i />
@@ -235,13 +237,17 @@ export default function DivinationPage() {
                       ? event.target.value
                       : normalizeQuestion(event.target.value));
                   }}
-                  onCompositionEnd={(event) => setQuestion(normalizeQuestion(event.currentTarget.value))}
+                  onCompositionStart={() => setIsComposingQuestion(true)}
+                  onCompositionEnd={(event) => {
+                    setIsComposingQuestion(false);
+                    setQuestion(normalizeQuestion(event.currentTarget.value));
+                  }}
                 />
-                <span>{Array.from(question).length} / 50</span>
+                <span>{questionLength} / 50</span>
               </div>
               <button
                 className={`${styles.goldButton} ${polish.action}`}
-                disabled={!question.trim()}
+                disabled={isComposingQuestion || questionLength < 4}
                 onPointerDown={(event) => {
                   // Keep the panel in place until the start button receives its click.
                   if (legacyKeyboardFallback) event.preventDefault();

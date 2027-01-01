@@ -272,6 +272,10 @@
         inset: 8px
     }
 
+    .ritual {
+        max-width: 100%
+    }
+
     .orbStage {
         width: 210px;
         height: 210px
