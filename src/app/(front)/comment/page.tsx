@@ -5,19 +5,13 @@ import { comments } from "@/lib/data";
 
 export const metadata: Metadata = {
   title: "老赖王思宇的评论 · 网友留言、精彩点评与事件交流",
+  description: "网友评论墙收录了读者对王思宇相关事件和网站内容的看法，涵盖欠薪经历、读者反馈和网站建议，并附有部分留言的站长回复。",
+  keywords: ["沈阳衡源网络科技", "辽宁志在远方网络科技", "大连火石致远科技", "王思宇", "甄世昊"],
   alternates: {
     canonical: "https://www.llwsydgs.com/comment"
   },
   openGraph: {
     url: "https://www.llwsydgs.cn/comment",
-  },
-  robots: {
-    index: false,
-    follow: false,
-    googleBot: {
-      index: false,
-      follow: false,
-    }
   }
 };
 

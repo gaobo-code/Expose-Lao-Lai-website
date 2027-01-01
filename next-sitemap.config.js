@@ -4,7 +4,6 @@ module.exports = {
   generateRobotsTxt: true,  // Generates robots.txt file (optional)
   sitemapSize: 500,  // Max number of URLs per sitemap file
   exclude: [
-    '/comment',
     '/all',
     '/all/*',
     '/manifest.json',
