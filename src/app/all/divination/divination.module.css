@@ -67,6 +67,27 @@
     .keyboardOpen .goldButton {
         height: 40px;
     }
+
+.keyboardFallback .content {
+    display: block;
+    max-height: 40dvh;
+    overflow-y: auto;
+}
+
+.keyboardFallback .ask {
+    position: relative;
+    top: auto;
+    left: auto;
+    width: 100%;
+    margin-top: 0;
+    transform: none;
+}
+
+.keyboardFallback .moon,
+.keyboardFallback .ask p {
+    display: none;
+}
+
 .backdrop {
     position: absolute;
     inset: 0;

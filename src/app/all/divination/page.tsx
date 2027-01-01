@@ -46,6 +46,7 @@ export default function DivinationPage() {
   const [cardHoverEnabled, setCardHoverEnabled] = useState(false);
   const [initialAskTop, setInitialAskTop] = useState<number | null>(null);
   const [keyboardOpen, setKeyboardOpen] = useState(false);
+  const [legacyKeyboardFallback, setLegacyKeyboardFallback] = useState(false);
   const askRef = useRef<HTMLDivElement>(null);
   const timers = useRef<number[]>([]);
 
@@ -92,6 +93,77 @@ export default function DivinationPage() {
     };
   }, []);
 
+  useEffect(() => {
+    const ua = navigator.userAgent;
+    const chromeVersion = /\bChrome\/(\d+)\b/i.exec(ua)?.[1];
+    if (
+      step !== "question" ||
+      !/\bAndroid\b/i.test(ua) ||
+      !/\bZhihuHybrid\b/i.test(ua) ||
+      !/\bwv\b/i.test(ua) ||
+      !chromeVersion ||
+      Number(chromeVersion) >= 139
+    ) return;
+
+    const ask = askRef.current;
+    const input = ask?.querySelector("textarea");
+    if (!ask || !input) return;
+
+    const viewport = window.visualViewport;
+    const readHeights = () => ({
+      visual: viewport?.height ?? window.innerHeight,
+      layout: document.documentElement.clientHeight,
+    });
+    let beforeFocus: ReturnType<typeof readHeights> | null = null;
+    let settleTimer: number | undefined;
+
+    const stopFallback = () => {
+      window.clearTimeout(settleTimer);
+      beforeFocus = null;
+      setLegacyKeyboardFallback(false);
+    };
+
+    const handleResize = () => {
+      if (!beforeFocus) return;
+
+      const current = readHeights();
+      if (beforeFocus.visual - current.visual > 2 || beforeFocus.layout - current.layout > 2) {
+        stopFallback();
+      }
+    };
+
+    const handleFocus = () => {
+      window.clearTimeout(settleTimer);
+      beforeFocus = readHeights();
+      // Give the keyboard animation a chance to report a normal viewport resize.
+      settleTimer = window.setTimeout(() => {
+        handleResize();
+        if (beforeFocus && document.activeElement === input) {
+          setLegacyKeyboardFallback(true);
+        }
+      }, 350);
+    };
+
+    const handleFormBlur = (event: FocusEvent) => {
+      if (!(event.relatedTarget instanceof Node) || !ask.contains(event.relatedTarget)) {
+        stopFallback();
+      }
+    };
+
+    input.addEventListener("focus", handleFocus);
+    ask.addEventListener("focusout", handleFormBlur);
+    viewport?.addEventListener("resize", handleResize);
+    window.addEventListener("resize", handleResize);
+
+    return () => {
+      window.clearTimeout(settleTimer);
+      input.removeEventListener("focus", handleFocus);
+      ask.removeEventListener("focusout", handleFormBlur);
+      viewport?.removeEventListener("resize", handleResize);
+      window.removeEventListener("resize", handleResize);
+    };
+  }, [step]);
+
   const chooseCard = (index: number) => {
     if (chosenCard !== null) return;
 
@@ -107,7 +179,7 @@ export default function DivinationPage() {
   };
 
   return (
-    <main className={`${styles.game} ${keyboardOpen ? styles.keyboardOpen : ""} ${magic.fontScope} ${polish.scene}`}>
+    <main className={`${styles.game} ${keyboardOpen || legacyKeyboardFallback ? styles.keyboardOpen : ""} ${legacyKeyboardFallback ? styles.keyboardFallback : ""} ${magic.fontScope} ${polish.scene}`}>
       <div className={styles.backdrop} aria-hidden="true" />
       <div className={styles.vignette} aria-hidden="true" />
       <div className={effects.aurora} aria-hidden="true" />
@@ -170,7 +242,12 @@ export default function DivinationPage() {
               <button
                 className={`${styles.goldButton} ${polish.action}`}
                 disabled={!question.trim()}
+                onPointerDown={(event) => {
+                  // Keep the panel in place until the start button receives its click.
+                  if (legacyKeyboardFallback) event.preventDefault();
+                }}
                 onClick={() => {
+                  setLegacyKeyboardFallback(false);
                   setCardHoverEnabled(false);
                   setStep("cards");
                 }}
