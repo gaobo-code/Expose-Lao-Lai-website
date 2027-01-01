@@ -5,23 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex">
   <title>软键盘视口测试</title>
-  <style>
-    :root { color-scheme: light dark; font: 16px/1.5 system-ui, sans-serif; }
-    * { box-sizing: border-box; }
-    body { margin: 0; }
-    main { max-width: 42rem; margin: auto; padding: 1rem 1rem 4rem; }
-    h1 { font-size: 1.45rem; margin: 0; }
-    p { margin: .6rem 0; }
-    input, button { font: inherit; padding: .45rem .6rem; }
-    input { width: 100%; margin: .25rem 0 .5rem; }
-    .readings { overflow-wrap: anywhere; font-variant-numeric: tabular-nums; }
-    pre { max-height: 14rem; overflow: auto; padding: .5rem; border: 1px solid GrayText; }
-    footer { position: fixed; inset: auto 0 0; padding: .3rem; background: #174467; color: white; text-align: center; pointer-events: none; }
-  </style>
+  <link rel="stylesheet" href="/viewport-test.css">
 </head>
 <body>
   <main>
     <h1>软键盘视口测试</h1>
+    <p>默认模式（未声明 <code>interactive-widget</code>）。<a href="/viewport-test-resizes-content.html">切换到 resizes-content</a></p>
     <p>保持屏幕方向和缩放不变。先收起键盘并重置，再点输入框弹出键盘，等约一秒后收起。收起后仍能看到本轮的最大缩小量和事件记录。</p>
     <label for="keyboard-input">测试输入框</label>
     <input id="keyboard-input" type="text" autocomplete="off" placeholder="点这里弹出键盘，无需输入">
@@ -30,93 +19,12 @@
     <p id="result"></p>
     <details>
       <summary>事件记录和浏览器信息</summary>
-      <p>页面未设置 <code>interactive-widget</code>。</p>
       <pre id="events"></pre>
       <p id="agent" class="readings"></p>
     </details>
     <noscript>此测试需要启用 JavaScript。</noscript>
   </main>
   <footer>布局视口底部标记</footer>
-  <script>
-    const input = document.getElementById('keyboard-input');
-    const readings = document.getElementById('readings');
-    const result = document.getElementById('result');
-    const eventLog = document.getElementById('events');
-    const viewport = window.visualViewport;
-    document.getElementById('agent').textContent = navigator.userAgent;
-
-    function measure() {
-      return {
-        visual: viewport ? viewport.height : null,
-        layout: document.documentElement.clientHeight
-      };
-    }
-
-    function pixels(value) {
-      return value === null ? '不可用' : `${Math.round(value)} px`;
-    }
-
-    let baseline;
-    let minimum;
-    let events;
-    let visualResizeCount;
-    let windowResizeCount;
-    let startedAt;
-    let poll;
-    let stopPoll;
-
-    function update(eventName) {
-      const current = measure();
-      minimum.layout = Math.min(minimum.layout, current.layout);
-      if (current.visual !== null) {
-        minimum.visual = Math.min(minimum.visual, current.visual);
-      }
-
-      if (eventName === 'visualViewport.resize') visualResizeCount += 1;
-      if (eventName === 'window.resize') windowResizeCount += 1;
-      if (eventName) {
-        const elapsed = Math.round(performance.now() - startedAt);
-        events.unshift(`+${elapsed} ms ${eventName} | 可视 ${pixels(current.visual)} | 布局 ${pixels(current.layout)}`);
-        events.length = Math.min(events.length, 80);
-        eventLog.textContent = events.join('\n');
-      }
-
-      const visualDrop = baseline.visual === null ? null : baseline.visual - minimum.visual;
-      const layoutDrop = baseline.layout - minimum.layout;
-      readings.textContent =
-        `可视视口 ${pixels(current.visual)}（基线 ${pixels(baseline.visual)}）；` +
-        `布局视口 ${pixels(current.layout)}（基线 ${pixels(baseline.layout)}）。`;
-      result.textContent =
-        `最大缩小量：可视 ${pixels(visualDrop)}，布局 ${pixels(layoutDrop)}。` +
-        `resize 次数：visualViewport ${viewport ? visualResizeCount : '不可用'}，window ${windowResizeCount}。`;
-    }
-
-    function reset() {
-      baseline = measure();
-      minimum = { ...baseline };
-      events = [];
-      visualResizeCount = 0;
-      windowResizeCount = 0;
-      startedAt = performance.now();
-      update('基线');
-    }
-
-    document.getElementById('reset').addEventListener('click', reset);
-    input.addEventListener('focus', () => {
-      clearTimeout(stopPoll);
-      clearInterval(poll);
-      update('输入框聚焦');
-      poll = setInterval(update, 150);
-    });
-    input.addEventListener('blur', () => {
-      update('输入框失焦');
-      stopPoll = setTimeout(() => clearInterval(poll), 1200);
-    });
-    window.addEventListener('resize', () => update('window.resize'));
-    if (viewport) {
-      viewport.addEventListener('resize', () => update('visualViewport.resize'));
-    }
-    reset();
-  </script>
+  <script src="/viewport-test.js"></script>
 </body>
 </html>

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, interactive-widget=resizes-content">
+  <meta name="robots" content="noindex">
+  <title>软键盘视口测试 · resizes-content</title>
+  <link rel="stylesheet" href="/viewport-test.css">
+</head>
+<body>
+  <main>
+    <h1>软键盘视口测试</h1>
+    <p>当前声明 <code>interactive-widget=resizes-content</code>。<a href="/viewport-test.html">切换到默认模式</a></p>
+    <p>保持屏幕方向和缩放不变。先收起键盘并重置，再点输入框弹出键盘，等约一秒后收起。收起后仍能看到本轮的最大缩小量和事件记录。</p>
+    <label for="keyboard-input">测试输入框</label>
+    <input id="keyboard-input" type="text" autocomplete="off" placeholder="点这里弹出键盘，无需输入">
+    <button id="reset" type="button">重置基线和记录</button>
+    <p id="readings" class="readings"></p>
+    <p id="result"></p>
+    <details>
+      <summary>事件记录和浏览器信息</summary>
+      <pre id="events"></pre>
+      <p id="agent" class="readings"></p>
+    </details>
+    <noscript>此测试需要启用 JavaScript。</noscript>
+  </main>
+  <footer>布局视口底部标记</footer>
+  <script src="/viewport-test.js"></script>
+</body>
+</html>
