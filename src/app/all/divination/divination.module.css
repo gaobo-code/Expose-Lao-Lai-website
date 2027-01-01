@@ -1,13 +1,14 @@
 .game {
     --gold: #e6c679;
+    --site-header-height: 56px;
     position: fixed;
     z-index: 1;
-    top: 56px;
+    top: var(--site-header-height);
     right: 0;
     left: 0;
     bottom: auto;
     width: 100%;
-    --layout-height: calc(100dvh - 56px);
+    --layout-height: calc(100dvh - var(--site-header-height));
     height: var(--layout-height);
     min-height: 0;
     overflow: hidden;
@@ -28,8 +29,9 @@
     }
 
     .keyboardOpen .shell {
+        --compact-shell-padding: 6px;
         grid-template-rows: 1fr;
-        padding: 6px 14px;
+        padding: var(--compact-shell-padding) 14px;
     }
 
     .keyboardOpen .content {
@@ -69,17 +71,20 @@
     }
 
 .keyboardFallback .content {
-    display: block;
-    max-height: 40dvh;
+    display: flex;
+    flex-direction: column;
+    /* Leave the bottom half and 16px clear when the keyboard size is unknown. */
+    height: max(0px, calc(50dvh - var(--site-header-height) - var(--compact-shell-padding) - 16px));
     overflow-y: auto;
 }
 
 .keyboardFallback .ask {
+    flex-shrink: 0;
     position: relative;
     top: auto;
     left: auto;
     width: 100%;
-    margin-top: 0;
+    margin-top: auto;
     transform: none;
 }
 
@@ -592,9 +597,7 @@
 
 @media(min-width:960px) {
     .game {
-        --layout-height: calc(100dvh - 68px);
-        top: 68px;
-        height: var(--layout-height)
+        --site-header-height: 68px;
     }
 }
 
